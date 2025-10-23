@@ -13,9 +13,9 @@ import java.util.logging.Logger;
  * Test servlet which can be used to invoke common JMS tasks in test classes.
  */
 @WebServlet("/test")
-public class JmsTestServlet extends HttpServlet {
+public class TestServlet extends HttpServlet {
 
-	private static final Logger LOGGER = Logger.getLogger(JmsTestServlet.class.toString());
+	private static final Logger LOGGER = Logger.getLogger(TestServlet.class.toString());
 
 	@Override
 	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws IOException {
